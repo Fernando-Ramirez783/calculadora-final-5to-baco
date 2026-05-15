@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="calc-container">
+
+        <input type="text" id="calc-display" disabled>
+        <div class="calc-buttonss">
+            <button onclick="appedNumber('1')">1</button>
+            <button onclick="appedNumber('2')">2</button>
+            <button onclick="appedNumber('3')">3</button>
+            <button onclick="appedNumber('4')">4</button>
+            <button onclick="appedNumber('5')">5</button>
+            <button onclick="appedNumber('6')">6</button>
+            <button onclick="appedNumber('7')">7</button>
+            <button onclick="appedNumber('8')">8</button>
+            <button onclick="appedNumber('9')">9</button>
+            <button onclick="appedNumber('0')">0</button>
+            
+            <button onclick="setOperation('+')">+</button>
+            <button onclick="setOperation('-')">-</button>
+            <button onclick="setOperation('/')">/</button>
+            <button onclick="setOperation('*')">*</button>
+            <button onclick="setOperation(' ')">*</button>
+            <button onclick="clearDisplay('c')">c</button>
+            
+            <button onclick="calculate()" id="calc-evaluate">=</button>
+
+        </div>
+
+    </div>
+
+    <script src="scrpt.js"></script>
+</body>
+</html>
